@@ -2,7 +2,7 @@
 
 This is the product file made from [Open Food Facts](https://world.openfoodfacts.org) that the Gluten Clues app uses. It is free to download, use and share under the license below.
 
-**Download:** [off.db.gzip](https://github.com/kateamllc/gluten-clues-data/releases/latest/download/off.db.gzip) (about 50 MB). Older versions are under [Releases](https://github.com/kateamllc/gluten-clues-data/releases). The newest version is the file in app versions 1.0.0 (19) and (20).
+**Download:** [off.db.gzip](https://github.com/kateamllc/gluten-clues-data/releases/latest/download/off.db.gzip) (about 50 MB). Older versions are under [Releases](https://github.com/kateamllc/gluten-clues-data/releases). The newest version is the file in app versions 1.0.0 (23) and (24).
 
 ## Credit and license
 
@@ -18,6 +18,7 @@ Open Food Facts did not make or approve this file or the app.
 
 - Only products sold in the United States, with a valid barcode, are kept.
 - Each product has our own answer about gluten and a short reason, both worked out by a program.
+- A few records that we know are incomplete, such as pretzels that list only their seasoning, are moved by hand to "check the label". This only happens where the program found no gluten ingredients or did not have enough information.
 - Product names include the brand and are shortened to 70 characters.
 - Ingredient lists are cut at 1,500 characters. Lists that could not be read are left empty.
 - Email addresses typed into a product name are removed.
